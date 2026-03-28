@@ -1,0 +1,3 @@
+Experiment,Best_CV_Score,Test_Accuracy,Test_F1_Macro,Test_F1_Weighted,Test_Precision_Macro,Test_Recall_Macro,Best_Params
+Unweighted,0.7807376543568522,0.8668903803131991,0.7864736355281318,0.8626178576353604,0.8091346697537806,0.7692536804664951,"{'subsample': 0.6, 'reg_lambda': 2.0, 'reg_alpha': 0.1, 'n_estimators': 500, 'min_child_weight': 5, 'max_depth': 7, 'learning_rate': 0.1, 'gamma': 0.1, 'colsample_bytree': 0.6}"
+Weighted,0.7855684249553351,0.7997762863534675,0.71957199854949,0.8089248442790142,0.6851742285216836,0.7723008748180374,"{'subsample': 0.8, 'reg_lambda': 1, 'reg_alpha': 0.1, 'n_estimators': 300, 'min_child_weight': 10, 'max_depth': 3, 'learning_rate': 0.1, 'gamma': 0.2, 'colsample_bytree': 0.8}"
